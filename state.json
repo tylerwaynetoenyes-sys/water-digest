@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-23T23:36:22",
+  "last_run": "2026-12-01T01:28:42",
   "seen": [
     "madison:94510",
     "madison:94625",
@@ -31,6 +31,7 @@
     "milwaukee:260869",
     "milwaukee:260964",
     "milwaukee:261052",
+    "milwaukee:261187",
     "milwaukeecounty:26-606",
     "racine:0706-26",
     "racine:0708-26",
@@ -94,11 +95,14 @@
     "stpaul:RES PH 26-268",
     "stpaul:RES PH 26-296",
     "stpaul:RES PH 26-313",
+    "stpaul:RES PH 26-331",
     "stpaul:RLH WB 26-4",
     "waukesha:ID#26-04310",
     "waukesha:ID#26-04362",
     "waukesha:ID#26-04503",
     "waukesha:ID#26-04609",
-    "waukesha:ID#26-04610"
+    "waukesha:ID#26-04610",
+    "waukesha:ID#26-04654",
+    "waukesha:ID#26-04685"
   ]
 }
