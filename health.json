@@ -1,41 +1,41 @@
 {
   "madison": {
-    "empty_runs": 1,
+    "empty_runs": 2,
     "ever_produced": true,
     "last_hit": "2026-11-23"
   },
   "manitowoc": {
-    "empty_runs": 1,
+    "empty_runs": 2,
     "ever_produced": true,
     "last_hit": "2026-11-23"
   },
   "milwaukee": {
-    "empty_runs": 0,
+    "empty_runs": 1,
     "ever_produced": true,
     "last_hit": "2026-12-01"
   },
   "milwaukeecounty": {
-    "empty_runs": 13,
+    "empty_runs": 14,
     "ever_produced": true,
     "last_hit": "2026-08-24"
   },
   "minneapolismn": {
-    "empty_runs": 21,
+    "empty_runs": 22,
     "ever_produced": false,
     "last_hit": null
   },
   "racine": {
-    "empty_runs": 1,
+    "empty_runs": 2,
     "ever_produced": true,
     "last_hit": "2026-11-23"
   },
   "stpaul": {
-    "empty_runs": 0,
+    "empty_runs": 1,
     "ever_produced": true,
     "last_hit": "2026-12-01"
   },
   "waukesha": {
-    "empty_runs": 0,
+    "empty_runs": 1,
     "ever_produced": true,
     "last_hit": "2026-12-01"
   }
